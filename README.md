@@ -1,8 +1,9 @@
-# shatvardhanreddy_AI_For_Business_Portfolio
+# Shatvardhanreddy_AI_For_Business_Portfolio
 Applied AI for Business Learning Portfolio - Hands on Projects
 
 Applied AI Solutions for Business and Technology <br>
 Shatvardhan Reddy Gudibandi <br>
+
 Reflection Section<br>
 Throughout all the modules, I gained a better understanding of Machine Learning and how it can be applied to real-world problems. I learned that developing a successful machine learning model involves more than just training an algorithm. Data preparation, cleaning, feature selection, model evaluation, and performance improvement are all important steps in the process. Working with Python libraries such as Pandas, NumPy, Matplotlib, Scikit-Learn, and Keras helped me understand the complete machine learning workflow.
 
